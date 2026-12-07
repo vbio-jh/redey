@@ -51,4 +51,4 @@ END$$
 DELIMITER ;
 
 CALL generate_test_data();
-DROP PROCEDURE generate_test_data();
+DROP PROCEDURE generate_test_data;
